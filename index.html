@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zhaofeng Wang | Cross-Border IP Counsel — Beijing</title>
+<meta name="description" content="Zhaofeng Wang advises overseas technology and manufacturing companies on patent, trade secret, trademark and copyright matters in China — bringing ten years of engineering practice to every brief." />
+<meta property="og:title" content="Zhaofeng Wang | Cross-Border IP Counsel — Beijing" />
+<meta property="og:description" content="Protecting innovation across borders. Patent, trade secret, trademark and copyright counsel for overseas clients in China." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* ============ DESIGN TOKENS ============ */
+:root {
+  --ink: #0F1B2D;
+  --ink-soft: #2C3E50;
+  --slate: #5A6B7C;
+  --line: #E3E7EC;
+  --line-dark: #C9D1DA;
+  --paper: #FAFBFC;
+  --paper-warm: #F4F1EA;
+  --gold: #B08A4A;
+  --gold-dark: #8A6B33;
+  --gold-soft: rgba(176, 138, 74, 0.12);
+  --navy: #1B3A5F;
+  --navy-deep: #16314F;
+  --white: #FFFFFF;
+  --serif: "Playfair Display", "Times New Roman", Georgia, serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --shadow-sm: 0 1px 3px rgba(15, 27, 45, 0.06);
+  --shadow-md: 0 4px 20px rgba(15, 27, 45, 0.08);
+  --shadow-lg: 0 12px 40px rgba(15, 27, 45, 0.12);
+  --radius: 2px;
+  --header-h: 76px;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============ RESET & BASE ============ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--sans);
+  color: var(--ink-soft);
+  background: var(--paper);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--navy); text-decoration: none; transition: color 0.25s var(--ease); }
+a:hover { color: var(--gold-dark); }
+ul, ol { list-style-position: outside; }
+h1, h2, h3, h4 { font-family: var(--serif); color: var(--ink); font-weight: 500; line-height: 1.25; letter-spacing: -0.01em; }
+::selection { background: var(--gold); color: #fff; }
+code { font-family: monospace; background: var(--paper-warm); padding: 1px 6px; border-radius: 3px; font-size: 0.85em; }
+
+/* ============ LAYOUT ============ */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.container-narrow { max-width: 860px; margin: 0 auto; padding: 0 32px; }
+main { margin-top: var(--header-h); }
+
+/* ============ HEADER ============ */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--header-h);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  z-index: 1000;
+  transition: box-shadow 0.3s var(--ease);
+}
+.header.scrolled { box-shadow: var(--shadow-md); }
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.brand-mark {
+  width: 42px; height: 42px;
+  border: 1.5px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--serif);
+  font-size: 17px;
+  color: var(--navy);
+  flex-shrink: 0;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.brand-name { font-family: var(--serif); font-size: 17px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.brand-sub { font-size: 9.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--slate); margin-top: 1px; white-space: nowrap; }
+.nav { display: flex; align-items: center; gap: 4px; }
+.nav-link {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  padding: 8px 13px;
+  border-radius: 3px;
+  position: relative;
+  white-space: nowrap;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 13px; right: 13px; bottom: 3px;
+  height: 1.5px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+.nav-link:hover { color: var(--ink); }
+.nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+.nav-link.active { color: var(--ink); }
+.nav-cta {
+  margin-left: 12px;
+  background: var(--navy);
+  color: #fff !important;
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.25s var(--ease);
+  white-space: nowrap;
+}
+.nav-cta:hover { background: var(--gold-dark); }
+.nav-cta::after { display: none; }
+
+/* Mobile menu toggle */
+.menu-toggle {
+  display: none;
+  width: 42px; height: 42px;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0;
+}
+.menu-toggle span {
+  width: 18px; height: 2px;
+  background: var(--ink);
+  display: block;
+  transition: all 0.3s var(--ease);
+}
+.menu-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle.open span:nth-child(2) { opacity: 0; }
+.menu-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Mobile drawer */
+.mobile-menu {
+  position: fixed;
+  top: var(--header-h); left: 0; right: 0; bottom: 0;
+  background: var(--white);
+  z-index: 999;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transform: translateX(100%);
+  transition: transform 0.35s var(--ease);
+  overflow-y: auto;
+}
+.mobile-menu.open { transform: translateX(0); }
+.mobile-menu .nav-link {
+  font-size: 17px;
+  padding: 16px 8px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mobile-menu .nav-link::after { display: none; }
+.mobile-menu .nav-link span { color: var(--gold); font-size: 12px; }
+.mobile-menu .nav-cta {
+  margin: 24px 0 0;
+  text-align: center;
+  padding: 15px;
+  font-size: 15px;
+}
+
+/* ============ PAGE SYSTEM ============ */
+.page-content { display: none; }
+.page-content.active { display: block; animation: pageFade 0.5s var(--ease); }
+@keyframes pageFade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============ HERO ============ */
+.hero {
+  position: relative;
+  color: #fff;
+  padding: 120px 0 100px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0F1B2D 0%, #1B3A5F 62%, #2C5278 100%);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -140px; right: -140px;
+  width: 460px; height: 460px;
+  border: 1px solid rgba(176, 138, 74, 0.35);
+  border-radius: 50%;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -180px; left: -120px;
+  width: 340px; height: 340px;
+  border: 1px solid rgba(176, 138, 74, 0.22);
+  border-radius: 50%;
+}
+.hero-inner { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.hero-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+.hero h1 {
+  font-size: clamp(36px, 5.2vw, 58px);
+  color: #fff;
+  max-width: 820px;
+  font-weight: 500;
+  margin-bottom: 28px;
+  line-height: 1.15;
+}
+.hero h1 em { color: var(--gold); font-style: normal; }
+.hero-sub {
+  font-size: clamp(15px, 1.6vw, 18px);
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 660px;
+  line-height: 1.65;
+  margin-bottom: 42px;
+}
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 30px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.3s var(--ease);
+  border: none;
+  font-family: var(--sans);
+  letter-spacing: 0.01em;
+}
+.btn-primary {
+  background: var(--gold);
+  color: #fff;
+}
+.btn-primary:hover { background: var(--gold-dark); color: #fff; transform: translateY(-1px); box-shadow: var(--shadow-md); }
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+}
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); background: rgba(176, 138, 74, 0.08); }
+.btn-navy {
+  background: var(--navy);
+  color: #fff;
+}
+.btn-navy:hover { background: var(--gold-dark); color: #fff; transform: translateY(-1px); box-shadow: var(--shadow-md); }
+.btn-sm { padding: 10px 18px; font-size: 13px; }
+
+/* Stats bar */
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--paper-warm);
+  border: 1px solid var(--line);
+  margin-top: -52px;
+  position: relative;
+  z-index: 5;
+}
+.stat {
+  padding: 28px 20px;
+  text-align: center;
+  border-right: 1px solid var(--line);
+}
+.stat:last-child { border-right: none; }
+.stat-num {
+  font-family: var(--serif);
+  font-size: 34px;
+  color: var(--navy);
+  font-weight: 600;
+  line-height: 1.1;
+}
+.stat-label {
+  font-size: 10.5px;
+  color: var(--slate);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* ============ SECTIONS ============ */
+.section { padding: 96px 0; }
+.section-warm { background: var(--paper-warm); }
+.section-white { background: var(--white); }
+.section-eyebrow {
+  font-size: 10.5px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.section-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 28px; height: 1px;
+  background: var(--gold);
+  margin-right: 12px;
+  vertical-align: middle;
+}
+.section-title {
+  font-size: clamp(26px, 3.4vw, 38px);
+  margin-bottom: 18px;
+}
+.section-lede {
+  font-size: 16px;
+  color: var(--slate);
+  max-width: 720px;
+  margin-bottom: 48px;
+}
+.section-lede.center { margin-left: auto; margin-right: auto; text-align: center; }
+.center { text-align: center; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+
+/* ============ PILLARS ============ */
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.pillar {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 40px 34px;
+  transition: all 0.35s var(--ease);
+  position: relative;
+}
+.pillar::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s var(--ease);
+}
+.pillar:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); border-color: var(--line-dark); }
+.pillar:hover::before { transform: scaleX(1); }
+.pillar-icon {
+  width: 52px; height: 52px;
+  border: 1.5px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 24px;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+}
+.pillar h3 { font-size: 20px; margin-bottom: 12px; }
+.pillar p { font-size: 14px; color: var(--slate); }
+
+/* ============ CASE CARDS ============ */
+.case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.case-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.35s var(--ease);
+}
+.case-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.case-tag {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  background: var(--gold-soft);
+  padding: 4px 10px;
+  display: inline-block;
+  margin-bottom: 18px;
+  font-weight: 600;
+  align-self: flex-start;
+}
+.case-card h3 { font-size: 17px; line-height: 1.4; margin-bottom: 12px; }
+.case-card p { font-size: 13.5px; color: var(--slate); flex-grow: 1; }
+.case-card .case-link {
+  margin-top: 18px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.case-card .case-link:hover { color: var(--gold-dark); }
+
+/* ============ CTA BAND ============ */
+.cta-band {
+  background: linear-gradient(135deg, var(--ink) 0%, var(--navy) 100%);
+  color: #fff;
+  text-align: center;
+  padding: 90px 32px;
+  position: relative;
+  overflow: hidden;
+}
+.cta-band::before {
+  content: "";
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 640px; height: 640px;
+  border: 1px solid rgba(176, 138, 74, 0.18);
+  border-radius: 50%;
+}
+.cta-band h2 {
+  color: #fff;
+  font-size: clamp(28px, 3.6vw, 42px);
+  margin-bottom: 16px;
+  position: relative; z-index: 2;
+}
+.cta-band p {
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 560px;
+  margin: 0 auto 36px;
+  font-size: 15px;
+  font-weight: 300;
+  position: relative; z-index: 2;
+}
+
+/* ============ TIMELINE ============ */
+.timeline { position: relative; padding-left: 36px; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px; top: 8px; bottom: 8px;
+  width: 1px;
+  background: var(--line-dark);
+}
+.timeline-item { position: relative; padding-bottom: 36px; }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -32px; top: 8px;
+  width: 17px; height: 17px;
+  border: 2.5px solid var(--gold);
+  background: var(--white);
+  border-radius: 50%;
+}
+.timeline-date {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.timeline-item h3 { font-size: 18px; margin-bottom: 6px; }
+.timeline-item .org { font-size: 13px; color: var(--slate); margin-bottom: 8px; }
+.timeline-item p { font-size: 14px; color: var(--ink-soft); }
+
+/* ============ QUOTE ============ */
+.quote {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(19px, 2.4vw, 24px);
+  color: var(--ink);
+  border-left: 3px solid var(--gold);
+  padding: 22px 30px;
+  margin: 40px 0;
+  background: var(--paper-warm);
+  line-height: 1.55;
+}
+.quote-cite {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--slate);
+  margin-top: 16px;
+  display: block;
+}
+
+/* ============ PROFILE ============ */
+.about-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 56px;
+  align-items: start;
+}
+.profile-photo-frame {
+  background: var(--paper-warm);
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+.profile-photo-frame img {
+  width: 100%;
+  object-fit: cover;
+  filter: grayscale(0.15);
+}
+.profile-caption {
+  text-align: center;
+  padding: 14px 10px 8px;
+  font-size: 12px;
+  color: var(--slate);
+}
+.profile-caption strong { color: var(--ink); display: block; font-family: var(--serif); font-size: 15px; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.skill-tag {
+  font-size: 12px;
+  padding: 7px 14px;
+  border: 1px solid var(--line-dark);
+  border-radius: 20px;
+  color: var(--ink-soft);
+  background: var(--white);
+}
+
+/* ============ PRACTICE ============ */
+.practice-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.practice-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 38px 34px;
+  transition: all 0.35s var(--ease);
+}
+.practice-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); border-color: var(--line-dark); }
+.practice-num {
+  font-family: var(--serif);
+  font-size: 15px;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+.practice-card h3 { font-size: 20px; margin-bottom: 12px; }
+.practice-card > p { font-size: 14px; color: var(--slate); margin-bottom: 16px; }
+.practice-card ul { padding-left: 20px; margin: 0; }
+.practice-card li { font-size: 13.5px; color: var(--ink-soft); margin-bottom: 7px; }
+
+/* ============ CROSS-BORDER ============ */
+.cb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.cb-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  padding: 36px 30px;
+  transition: all 0.35s var(--ease);
+}
+.cb-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.cb-card h3 { font-size: 18px; margin-bottom: 14px; }
+.cb-card p { font-size: 13.5px; color: var(--slate); }
+.cb-card ul { padding-left: 20px; margin: 0; }
+.cb-card li { font-size: 13.5px; color: var(--ink-soft); margin-bottom: 8px; }
+.cb-icon {
+  font-size: 24px;
+  margin-bottom: 18px;
+  color: var(--gold);
+  font-family: var(--serif);
+}
+
+/* ============ FAQ ============ */
+.faq { max-width: 780px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-q {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 22px 0;
+  font-family: var(--serif);
+  font-size: 17px;
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-weight: 500;
+}
+.faq-q .plus {
+  font-size: 22px;
+  color: var(--gold);
+  transition: transform 0.3s var(--ease);
+  flex-shrink: 0;
+  font-family: var(--sans);
+  font-weight: 400;
+}
+.faq-item.open .faq-q .plus { transform: rotate(45deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s var(--ease); }
+.faq-a p { padding: 0 0 24px; font-size: 14.5px; color: var(--slate); }
+
+/* ============ PROCESS ============ */
+.process-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: step; }
+.step-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 30px 22px;
+  position: relative;
+  transition: all 0.35s var(--ease);
+  text-align: center;
+}
+.step-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); border-color: var(--line-dark); }
+.step-num {
+  font-family: var(--serif);
+  font-size: 42px;
+  color: var(--gold);
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+.step-card h3 { font-size: 15px; margin-bottom: 10px; letter-spacing: 0.01em; }
+.step-card p { font-size: 12.5px; color: var(--slate); line-height: 1.55; }
+.step-arrow { position: relative; }
+.process-grid > *:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  right: -14px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold);
+  font-size: 16px;
+  z-index: 3;
+  background: var(--paper-warm);
+  padding: 4px;
+}
+
+/* ============ INSIGHTS ============ */
+.insights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.insight-list { list-style: none; }
+.insight-list li {
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+}
+.insight-list li:first-child { padding-top: 0; }
+.insight-type {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.insight-list h3 { font-size: 17px; margin-bottom: 8px; line-height: 1.4; }
+.insight-list p { font-size: 13.5px; color: var(--slate); }
+
+/* ============ CONTACT ============ */
+.contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+.contact-form {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 40px;
+}
+.form-group { margin-bottom: 22px; }
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 8px;
+}
+.form-group label .req { color: var(--gold-dark); }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid var(--line-dark);
+  border-radius: 3px;
+  font-family: var(--sans);
+  font-size: 14.5px;
+  color: var(--ink);
+  background: var(--paper);
+  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  appearance: none;
+  -webkit-appearance: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(176, 138, 74, 0.12);
+  background: var(--white);
+}
+.form-group textarea { min-height: 140px; resize: vertical; }
+.form-group select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235A6B7C' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+.form-note { font-size: 12px; color: var(--slate); margin-top: 14px; }
+.form-success {
+  display: none;
+  background: #EAF3EA;
+  border: 1px solid #B7D4B7;
+  color: #2E5E2E;
+  padding: 18px 22px;
+  border-radius: 3px;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+.form-success.show { display: block; animation: pageFade 0.4s var(--ease); }
+.contact-info { background: var(--paper-warm); border: 1px solid var(--line); padding: 40px; }
+.contact-info h3 { font-size: 18px; margin-bottom: 22px; }
+.info-row { margin-bottom: 26px; }
+.info-row:last-child { margin-bottom: 0; }
+.info-label {
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.info-value { font-size: 15px; color: var(--ink-soft); }
+.info-value a { font-weight: 500; }
+.contact-note {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  color: var(--slate);
+  line-height: 1.7;
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  background: var(--ink);
+  color: rgba(255, 255, 255, 0.65);
+  padding: 64px 0 0;
+}
+.footer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px 48px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  gap: 48px;
+}
+.footer h4 {
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-weight: 600;
+}
+.footer p { font-size: 13.5px; line-height: 1.8; }
+.footer ul { list-style: none; }
+.footer ul li { margin-bottom: 10px; }
+.footer ul a { color: rgba(255, 255, 255, 0.65); font-size: 13.5px; }
+.footer ul a:hover { color: var(--gold); }
+.footer .brand-name { color: #fff; }
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 24px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.footer-disclaimer { font-size: 11px; color: rgba(255, 255, 255, 0.4); line-height: 1.7; }
+
+/* ============ REVEAL ANIMATION ============ */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+.reveal.revealed { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+
+/* ============ BACK TO TOP ============ */
+.back-top {
+  position: fixed;
+  bottom: 32px; right: 32px;
+  width: 46px; height: 46px;
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: all 0.35s var(--ease);
+  z-index: 900;
+  box-shadow: var(--shadow-md);
+}
+.back-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+.back-top:hover { background: var(--gold-dark); }
+
+/* ============ BREADCRUMB MINI ============ */
+.page-hero {
+  background: linear-gradient(135deg, #0F1B2D 0%, #1B3A5F 70%);
+  color: #fff;
+  padding: 88px 0 72px;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero::after {
+  content: "";
+  position: absolute;
+  top: -80px; right: -80px;
+  width: 260px; height: 260px;
+  border: 1px solid rgba(176, 138, 74, 0.3);
+  border-radius: 50%;
+}
+.page-hero .container { position: relative; z-index: 2; }
+.page-hero h1 { color: #fff; font-size: clamp(30px, 4vw, 44px); margin-bottom: 16px; }
+.page-hero p { color: rgba(255, 255, 255, 0.8); font-weight: 300; max-width: 640px; font-size: 16px; }
+.page-hero .hero-eyebrow { margin-bottom: 18px; }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1080px) {
+  .pillars, .case-grid, .cb-grid { grid-template-columns: repeat(2, 1fr); }
+  .process-grid { grid-template-columns: repeat(3, 1fr); }
+  .process-grid > *:nth-child(3)::after { display: none; }
+  .about-grid { grid-template-columns: 300px 1fr; gap: 40px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .nav { display: none; }
+  .menu-toggle { display: flex; }
+  .nav-cta.nav-cta-desktop { display: none; }
+  .pillars, .case-grid, .cb-grid, .practice-grid, .insights-grid, .contact-grid, .about-grid { grid-template-columns: 1fr; }
+  .stats-bar { grid-template-columns: repeat(2, 1fr); }
+  .stat:nth-child(2) { border-right: none; }
+  .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .process-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+  .process-grid > *:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -20px; transform: translateX(-50%); }
+  .process-grid > *:nth-child(3)::after { display: block; }
+  .hero { padding: 100px 0 90px; }
+  .contact-form, .contact-info { padding: 28px; }
+}
+@media (max-width: 560px) {
+  .container, .container-narrow, .header-inner, .hero-inner, .footer-grid { padding-left: 20px; padding-right: 20px; }
+  .stats-bar { grid-template-columns: 1fr 1fr; }
+  .section { padding: 64px 0; }
+  .btn { width: 100%; justify-content: center; }
+  .hero-actions { flex-direction: column; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#/home" class="brand" data-route="home">
+      <span class="brand-mark">ZW</span>
+      <span>
+        <span class="brand-name" style="display:block">Zhaofeng Wang</span>
+        <span class="brand-sub">Cross-Border IP Counsel</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link" data-route="home" href="#/home">Home</a>
+      <a class="nav-link" data-route="about" href="#/about">About</a>
+      <a class="nav-link" data-route="practice" href="#/practice">Practice</a>
+      <a class="nav-link" data-route="cross-border" href="#/cross-border">Cross-Border IP</a>
+      <a class="nav-link" data-route="cases" href="#/cases">Cases</a>
+      <a class="nav-link" data-route="process" href="#/process">Process</a>
+      <a class="nav-link" data-route="insights" href="#/insights">Insights</a>
+      <a class="nav-link nav-cta nav-cta-desktop" data-route="contact" href="#/contact">Book Consultation</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a class="nav-link" data-route="home" href="#/home">Home <span>→</span></a>
+  <a class="nav-link" data-route="about" href="#/about">About <span>→</span></a>
+  <a class="nav-link" data-route="practice" href="#/practice">Practice Areas <span>→</span></a>
+  <a class="nav-link" data-route="cross-border" href="#/cross-border">Cross-Border IP <span>→</span></a>
+  <a class="nav-link" data-route="cases" href="#/cases">Cases <span>→</span></a>
+  <a class="nav-link" data-route="process" href="#/process">Service Process <span>→</span></a>
+  <a class="nav-link" data-route="insights" href="#/insights">Insights <span>→</span></a>
+  <a class="nav-link" data-route="contact" href="#/contact">Contact <span>→</span></a>
+  <a class="nav-link nav-cta" data-route="contact" href="#/contact">Book a 30-Minute Consultation</a>
+</div>
+
+<main>
+
+<!-- ============================================================
+     HOME
+============================================================ -->
+<section class="page-content" id="home">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow reveal">Cross-Border Intellectual Property Counsel · Beijing</p>
+      <h1 class="reveal reveal-delay-1">When your technology meets the Chinese market, you need a counsel who can read <em>both the patent and the courtroom</em>.</h1>
+      <p class="hero-sub reveal reveal-delay-2">
+        Zhaofeng Wang advises overseas technology and manufacturing companies on patent, trade secret,
+        trademark and copyright matters in China — bringing ten years of engineering practice to every brief.
+      </p>
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#/contact" class="btn btn-primary" data-route="contact">Book a 30-Minute Consultation</a>
+        <a href="#/cross-border" class="btn btn-outline" data-route="cross-border">See How We Work</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="container">
+    <div class="stats-bar reveal">
+      <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Years Engineering<br>(Mobile Core, Huawei)</div></div>
+      <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Countries Served<br>(Global Roll-outs)</div></div>
+      <div class="stat"><div class="stat-num">LL.M.</div><div class="stat-label">Intellectual Property<br>Beijing Inst. of Tech.</div></div>
+      <div class="stat"><div class="stat-num">EN / 中</div><div class="stat-label">Fluent Working<br>Languages</div></div>
+    </div>
+  </div>
+
+  <!-- THREE PILLARS -->
+  <div class="section section-white">
+    <div class="container">
+      <p class="section-eyebrow reveal">Why Engage This Counsel</p>
+      <h2 class="section-title reveal">Three reasons foreign clients trust the brief</h2>
+      <p class="section-lede reveal">Every engagement is anchored in the same three commitments.</p>
+      <div class="pillars">
+        <div class="pillar reveal">
+          <div class="pillar-icon">01</div>
+          <h3>Engineering Pedigree</h3>
+          <p>A decade at Huawei building mobile core networks for operators in 20+ countries — Telefonica, Telkom, Vimplecom and others. The technical record of your case will not need to be explained twice.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-1">
+          <div class="pillar-icon">02</div>
+          <h3>Court-Tested Results</h3>
+          <p>Patent invalidations won. Infringement suits defended — often by attacking the technical evidence at its root. Trade secrets protected, and defended when misappropriated.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-2">
+          <div class="pillar-icon">03</div>
+          <h3>Bilingual by Default</h3>
+          <p>Fluent written and spoken English. Briefings, strategy memos, pleadings and hearings handled end-to-end without translation friction — so nothing is lost between languages.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SELECTED CASES -->
+  <div class="section section-warm">
+    <div class="container">
+      <p class="section-eyebrow reveal">Selected Work</p>
+      <h2 class="section-title reveal">Matters that demonstrate the difference</h2>
+      <p class="section-lede reveal">Anonymised summaries of recent engagements. Full case analyses on the Cases page.</p>
+      <div class="case-grid">
+        <div class="case-card reveal">
+          <span class="case-tag">Patent · Infringement Defence</span>
+          <h3>Hubei Electrical Appliance Manufacturer — Multi-Million RMB Defence</h3>
+          <p>Forensic reading of a control chip's logic flow, combined with legitimate-source and non-infringement defences, eliminated multi-million RMB loss exposure.</p>
+          <a href="#/cases" class="case-link" data-route="cases">Read the Case →</a>
+        </div>
+        <div class="case-card reveal reveal-delay-1">
+          <span class="case-tag">Patent · Invalidation</span>
+          <h3>Zhangjiagang Elevator Decor Co. — Core Patent Revived</h3>
+          <p>When CNIPA invalidated the client's core elevator patent, mechanical analysis of the system rebutted each piece of cited evidence and restored the commercial interest.</p>
+          <a href="#/cases" class="case-link" data-route="cases">Read the Case →</a>
+        </div>
+        <div class="case-card reveal reveal-delay-2">
+          <span class="case-tag">Patent · Infringement Defence</span>
+          <h3>Liaoning Petrochemical Machinery — Suit Withdrawn</h3>
+          <p>Fatal evidentiary gaps in the plaintiff's proof were identified and a prior-art, non-infringement defence assembled. The plaintiff withdrew the suit.</p>
+          <a href="#/cases" class="case-link" data-route="cases">Read the Case →</a>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:44px;" class="reveal">
+        <a href="#/cases" class="btn btn-navy" data-route="cases">All Representative Cases</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CROSS-BORDER TEASER -->
+  <div class="section section-white">
+    <div class="container">
+      <div class="two-col-block" style="display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center;">
+        <div class="reveal">
+          <p class="section-eyebrow">The Flagship Difference</p>
+          <h2 class="section-title" style="margin-bottom:20px;">Why China IP is a discipline of its own</h2>
+          <p style="margin-bottom:16px;">First-to-file trademarks. Absolute novelty patents. No discovery in the US sense. Three forums — CNIPA, the People's Courts and the Supreme People's Court — with different procedures and different timelines.</p>
+          <p style="margin-bottom:28px;">Foreign rights-holders need a counsel who can navigate all three, in English, without losing the technical thread.</p>
+          <a href="#/cross-border" class="btn btn-navy" data-route="cross-border">Explore Cross-Border IP</a>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="quote" style="margin:0;">
+            "The client's question is never 'what is the Chinese law?' — it is 'what will actually happen in my case?' The answer requires reading the technical record, the evidence and the courtroom at once."
+            <span class="quote-cite">— Working philosophy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <h2 class="reveal">Tell us what is happening in China.<br>We will tell you what to do next.</h2>
+    <p class="reveal reveal-delay-1">A confidential 30-minute consultation, in English, under privilege. No obligation, no pressure — just a clear read on your position.</p>
+    <a href="#/contact" class="btn btn-primary reveal reveal-delay-2" data-route="contact">Request a Consultation</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT
+============================================================ -->
+<section class="page-content" id="about">
+  <div class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">About</p>
+      <h1>The engineer who became the litigator</h1>
+      <p>A rare dual identity: a decade building mobile core networks for operators in more than twenty countries, then a rigorous legal education and courtroom practice in intellectual property.</p>
+    </div>
+  </div>
+
+  <div class="section section-white">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="profile-photo-frame">
+            <img src="profile-photo.jpg" alt="Zhaofeng Wang — Cross-Border IP Counsel" />
+            <div class="profile-caption">
+              <strong>Zhaofeng Wang (Hughes)</strong>
+              Attorney at Beijing Hengdu Law Firm
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Patent Litigation</span>
+            <span class="skill-tag">Trade Secrets</span>
+            <span class="skill-tag">Trademark</span>
+            <span class="skill-tag">Copyright</span>
+            <span class="skill-tag">3GPP / 5GC</span>
+            <span class="skill-tag">English · 中文</span>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="section-eyebrow">Professional Narrative</p>
+          <h2 class="section-title">From Huawei's core network to the core of IP disputes</h2>
+          <p>Zhaofeng Wang began his career in telecommunications engineering — first at Shanghai Bell Alcatel, then for fourteen years across two stints culminating in a decade at Huawei Technologies, where he served as a Mobile Packet Core Engineer and technical specialist. He designed networks, delivered major projects, lectured at the Shanghai R&amp;D Centre and for Huawei's Russian training programmes, and supported more than thirty major projects across twenty-plus countries.</p>
+          <p>In 2022 he turned to the law. He earned an LL.M. in Intellectual Property Law from Beijing Institute of Technology — his master's thesis examined the head-knowledge defence in trade secret law — and interned as a judge's assistant at the Beijing Intellectual Property Court, one of the four specialised IP courts in China.</p>
+          <p>Today, as a practising lawyer at Beijing Hengdu Law Firm, he represents foreign and domestic technology companies in patent infringement disputes, patent invalidation proceedings, trade secret protection, and trademark and copyright matters — and advises research institutes on trade secret governance. He is a member of the China Intellectual Property Research Society.</p>
+
+          <div class="quote">
+            "When the technical record is the case, the lawyer who built the technical record is the lawyer you want beside you."
+            <span class="quote-cite">— Positioning statement</span>
+          </div>
+
+          <p class="section-eyebrow" style="margin-top:40px;">Career Path</p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">May 2026 — Present</div>
+              <h3>Attorney</h3>
+              <div class="org">Beijing Hengdu Law Firm</div>
+              <p>IP litigation, trade secret protection and technology-related commercial disputes.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Aug 2025 — May 2026</div>
+              <h3>Attorney</h3>
+              <div class="org">Beijing Gaopeng &amp; Partners</div>
+              <p>Patent and trade secret disputes for technology clients.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Jun 2024 — Aug 2025</div>
+              <h3>Trainee Lawyer</h3>
+              <div class="org">Beijing Xuanyan Law Firm</div>
+              <p>Civil and commercial disputes, patent and trade secret matters.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Jun 2023 — Aug 2023</div>
+              <h3>Internship · Judge's Assistant</h3>
+              <div class="org">Beijing Intellectual Property Court</div>
+              <p>Exposure to the working of China's specialised IP bench.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Sep 2010 — Oct 2015，Jan 2018 — May 2022</div>
+              <h3>Mobile Packet Core Engineer</h3>
+              <div class="org">Huawei Technologies Co., Ltd</div>
+              <p>Expert in 3GPP protocols and Huawei core-network solutions; network design, project delivery, major-incident resolution; supported 30+ projects in 20+ countries.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Mar 2008 — Jun 2010</div>
+              <h3>Mobile Core Engineer</h3>
+              <div class="org">Shanghai Guoxiang Info Technologies / Shanghai Bell Alcatel</div>
+              <p>Early career in mobile core network engineering.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Education -->
+  <div class="section section-warm">
+    <div class="container-narrow">
+      <p class="section-eyebrow center reveal">Education &amp; Credentials</p>
+      <h2 class="section-title center reveal">A curriculum built for the technical client</h2>
+      <div class="insights-grid" style="margin-top:40px;">
+        <div class="reveal">
+          <h4 style="font-family:var(--sans); font-size:13px; text-transform:uppercase; letter-spacing:0.14em; color:var(--accent,#1B3A5F); margin-bottom:16px; font-weight:600;">Degrees</h4>
+          <ul class="insight-list" style="list-style:none;">
+            <li>
+              <div class="insight-type">Master of Law · 2022 — 2025</div>
+              <h3>Intellectual Property Law</h3>
+              <p>Beijing Institute of Technology. Master's thesis: <em>A Study of the Head Knowledge Defense in Trade Secret Law</em>.</p>
+            </li>
+            <li>
+              <div class="insight-type">Master of Arts · 2016 — 2017</div>
+              <h3>Ministry Leadership / Vocational Stewardship</h3>
+              <p>Moody Theological Seminary, Chicago.</p>
+            </li>
+            <li>
+              <div class="insight-type">Bachelor of Engineering · 2004 — 2008</div>
+              <h3>Telecommunications Engineering</h3>
+              <p>Xi'an University of Posts &amp; Telecommunications.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h4 style="font-family:var(--sans); font-size:13px; text-transform:uppercase; letter-spacing:0.14em; color:var(--accent,#1B3A5F); margin-bottom:16px; font-weight:600;">Professional Memberships</h4>
+          <ul class="insight-list" style="list-style:none;">
+            <li>
+              <div class="insight-type">Membership</div>
+              <h3>China Intellectual Property Research Society</h3>
+              <p>Active member, contributing to scholarship and discourse on Chinese IP law.</p>
+            </li>
+            <li>
+              <div class="insight-type">Languages</div>
+              <h3>English — Professional Fluency</h3>
+              <p>Fluent in written and spoken English; comfortable drafting, advocacy and client communication in both languages.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <h2 class="reveal">Want to know if your matter fits?</h2>
+    <p class="reveal reveal-delay-1">A 30-minute call will tell you more than a month of reading websites.</p>
+    <a href="#/contact" class="btn btn-primary reveal reveal-delay-2" data-route="contact">Book a Consultation</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRACTICE AREAS
+============================================================ -->
+<section class="page-content" id="practice">
+  <div class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Practice Areas</p>
+      <h1>Intellectual property, handled for technology companies</h1>
+      <p>Every practice area below is delivered with the same discipline: read the technology first, then read the law against it.</p>
+    </div>
+  </div>
+
+  <div class="section section-white">
+    <div class="container">
+      <div class="practice-grid">
+        <div class="practice-card reveal">
+          <div class="practice-num">01 · PATENT</div>
+          <h3>Patent Litigation &amp; Invalidation</h3>
+          <p>Patent disputes are decided as much in the claim chart as in the courtroom. Our engineering background lets us interrogate both with equal rigour.</p>
+          <ul>
+            <li>Patent infringement litigation (plaintiff &amp; defendant)</li>
+            <li>Invalidation proceedings before CNIPA and the Beijing IP Court</li>
+            <li>Freedom-to-operate and non-infringement analyses</li>
+            <li>Existing-technique and legitimate-source defences</li>
+            <li>Patent stability and enforceability opinions</li>
+          </ul>
+        </div>
+        <div class="practice-card reveal reveal-delay-1">
+          <div class="practice-num">02 · TRADE SECRET</div>
+          <h3>Trade Secret Protection &amp; Defence</h3>
+          <p>Trade secrets — from algorithms to client lists to manufacturing know-how — demand a governance framework and, when breached, a decisive response.</p>
+          <ul>
+            <li>Trade secret management programmes and audits</li>
+            <li>Head-knowledge defence analysis for departing employees</li>
+            <li>Misappropriation claims: civil, administrative and criminal referral</li>
+            <li>Evidence preservation and injunction applications</li>
+            <li>Contractual frameworks: NDA, non-compete, IP assignment</li>
+          </ul>
+        </div>
+        <div class="practice-card reveal">
+          <div class="practice-num">03 · TRADEMARK</div>
+          <h3>Trademark Disputes</h3>
+          <p>China's first-to-file system rewards speed — and punishes the unwary. We help foreign brands secure, defend and enforce their marks.</p>
+          <ul>
+            <li>Trademark opposition, refusal review and invalidation</li>
+            <li>Anti-squatting actions and bad-faith registration challenges</li>
+            <li>Administrative enforcement against infringers</li>
+            <li>Brand protection strategy for market entry</li>
+            <li>Well-known mark recognition assistance</li>
+          </ul>
+        </div>
+        <div class="practice-card reveal reveal-delay-1">
+          <div class="practice-num">04 · COPYRIGHT</div>
+          <h3>Copyright Matters</h3>
+          <p>Software, content and creative works need protection beyond the obvious. We handle the full spectrum of copyright disputes.</p>
+          <ul>
+            <li>Infringement litigation and evidence preservation</li>
+            <li>Software copyright protection and dispute resolution</li>
+            <li>Online piracy takedown and cease-and-desist campaigns</li>
+            <li>Licensing and assignment review</li>
+            <li>Platform and e-commerce enforcement</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:56px;" class="reveal">
+        <div class="quote">
+          "Technology companies do not come to a lawyer to be educated about the law. They come to be represented in it — quickly, precisely and in their own language."
+          <span class="quote-cite">— How each practice area is approached</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Corporate & commercial -->
+  <div class="section section-warm">
+    <div class="container-narrow">
+      <p class="section-eyebrow center reveal">Also Serving</p>
+      <h2 class="section-title center reveal">Technology-Related Commercial Matters</h2>
+      <p class="section-lede center reveal" style="margin-bottom:36px;">IP disputes rarely arrive alone. Contracts, licensing and employment issues travel with them — and are handled in the same engagement.</p>
+      <div class="practice-grid" style="grid-template-columns:1fr 1fr;">
+        <div class="practice-card reveal">
+          <div class="practice-num">05 · COMMERCIAL</div>
+          <h3>Contract &amp; Commercial Disputes</h3>
+          <p>Construction, purchase-sale, leasing and private-lending disputes — including large-scale labour negotiation and mediation work.</p>
+        </div>
+        <div class="practice-card reveal reveal-delay-1">
+          <div class="practice-num">06 · ADVISORY</div>
+          <h3>Corporate &amp; IP Advisory</h3>
+          <p>Annual legal counsel for technology companies: contract review, IP governance, compliance and dispute prevention.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <h2 class="reveal">Not sure which practice area fits?</h2>
+    <p class="reveal reveal-delay-1">Describe the situation in a sentence or two — we will map it to the right route.</p>
+    <a href="#/contact" class="btn btn-primary reveal reveal-delay-2" data-route="contact">Describe Your Matter</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     CROSS-BORDER IP
+============================================================ -->
+<section class="page-content" id="cross-border">
+  <div class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Cross-Border IP</p>
+      <h1>Your technology crossed a border. Your protection should too.</h1>
+      <p>The flagship difference: a Chinese IP counsel who speaks the language of your engineers, your lawyers and your business — all three.</p>
+    </div>
+  </div>
+
+  <!-- Section A -->
+  <div class="section section-white">
+    <div class="container">
+      <p class="section-eyebrow reveal">Section 01</p>
+      <h2 class="section-title reveal">Why China IP is a different discipline</h2>
+      <p class="section-lede reveal">The rules that protect your IP at home may not protect it here — and some of them may hurt you. A foreign rights-holder needs this landscape explained plainly.</p>
+      <div class="cb-grid">
+        <div class="cb-card reveal">
+          <div class="cb-icon">Ⅰ</div>
+          <h3>Three forums, three procedures</h3>
+          <p>The CNIPA, the People's Courts and the Supreme People's Court each handle IP differently. Invalidation, infringement and enforcement do not travel in one straight line — they interact.</p>
+        </div>
+        <div class="cb-card reveal reveal-delay-1">
+          <div class="cb-icon">Ⅱ</div>
+          <h3>First-to-file &amp; absolute novelty</h3>
+          <p>Trademarks go to whoever files first — not first to use. Patents require absolute novelty worldwide. Both rules punish delay and reward disciplined filing strategy.</p>
+        </div>
+        <div class="cb-card reveal reveal-delay-2">
+          <div class="cb-icon">Ⅲ</div>
+          <h3>A different evidence world</h3>
+          <p>No US-style discovery. Evidence preservation applications, not subpoenas. The proof culture is different — and preparation starts before the dispute, not after.</p>
+        </div>
+        <div class="cb-card reveal">
+          <div class="cb-icon">Ⅳ</div>
+          <h3>Timelines that reward speed</h3>
+          <p>Injunctions, evidence preservation and administrative enforcement move fast — and correctly — when the groundwork has been laid in advance.</p>
+        </div>
+        <div class="cb-card reveal reveal-delay-1">
+          <div class="cb-icon">Ⅴ</div>
+          <h3>A counsel is non-optional</h3>
+          <p>Filing a patent in China without local counsel is possible. Defending one in litigation is not. The question is only which counsel — and whether they can read your technology.</p>
+        </div>
+        <div class="cb-card reveal reveal-delay-2">
+          <div class="cb-icon">Ⅵ</div>
+          <h3>The wrong counsel is costly</h3>
+          <p>A generic commercial lawyer without technical depth will translate your dispute into boilerplate. The cost is measured in lost claims, not just legal fees.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section B -->
+  <div class="section section-warm">
+    <div class="container">
+      <p class="section-eyebrow reveal">Section 02</p>
+      <h2 class="section-title reveal">Where we help foreign rights-holders</h2>
+      <p class="section-lede reveal">From pre-market planning to post-judgment enforcement — the full arc of IP protection in China.</p>
+      <div class="two-col-block" style="display:grid; grid-template-columns:1fr 1fr; gap:28px;">
+        <div class="cb-card reveal" style="background:var(--white); border:1px solid var(--line); padding:36px 30px;">
+          <h3>Before Market Entry</h3>
+          <ul>
+            <li>Pre-market risk assessments and freedom-to-operate analyses</li>
+            <li>Defensive portfolio strategy and China filing strategy</li>
+            <li>Trademark clearance and early filing to pre-empt squatters</li>
+            <li>Trade secret governance design before you enter the market</li>
+            <li>Supply-chain and OEM/IP ownership structuring</li>
+          </ul>
+        </div>
+        <div class="cb-card reveal reveal-delay-1" style="background:var(--white); border:1px solid var(--line); padding:36px 30px;">
+          <h3>In a Live Dispute</h3>
+          <ul>
+            <li>Patent invalidation proceedings before CNIPA / Beijing IP Court</li>
+            <li>Infringement litigation — as plaintiff or defendant</li>
+            <li>Evidence preservation and pre-suit injunction applications</li>
+            <li>Online and offline infringement monitoring campaigns</li>
+            <li>Administrative enforcement and criminal referral</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section C -->
+  <div class="section section-white">
+    <div class="container">
+      <p class="section-eyebrow reveal">Section 03</p>
+      <h2 class="section-title reveal">What working together looks like, from abroad</h2>
+      <div class="cb-grid">
+        <div class="cb-card reveal">
+          <h3>English-speaking intake</h3>
+          <p>Your first call, your strategy memos and your updates are in English. No internal translation bottleneck, no meaning lost between languages.</p>
+        </div>
+        <div class="cb-card reveal reveal-delay-1">
+          <h3>Direct coordination with your counsel</h3>
+          <p>If you already have foreign counsel of record, we coordinate directly — filings, deadlines and strategy in lockstep.</p>
+        </div>
+        <div class="cb-card reveal reveal-delay-2">
+          <h3>Transparent engagement</h3>
+          <p>Clear scope, defined milestones, predictable fee arrangements. You approve the strategy memo before any engagement begins.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section section-warm">
+    <div class="container-narrow">
+      <p class="section-eyebrow center reveal">FAQ</p>
+      <h2 class="section-title center reveal">Common questions, answered plainly</h2>
+      <div class="faq reveal" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">Do you accept clients from outside China?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes — a substantial share of our work is for overseas clients and their foreign counsel. Initial consultations are held by video call, and updates are delivered in English on an agreed cadence.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I instruct you directly, or must I go through a local firm?<span class="plus">+</span></button>
+          <div class="faq-a"><p>You may instruct us directly. Where your jurisdiction or preference requires coordination through your foreign counsel, we work in that structure too — and many engagements are precisely that.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What information can I share in the first call?<span class="plus">+</span></button>
+          <div class="faq-a"><p>The initial consultation is confidential and under privilege. We will ask for the essentials — the technology, the dispute or the market-entry plan — and advise on what should be shared in writing afterwards.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How do fees work for overseas clients?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Every engagement opens with a written strategy memo that sets out scope, milestones and a transparent fee envelope. Court and official fees are itemised separately. No surprise invoices.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Why is a technically literate counsel so important for IP cases?<span class="plus">+</span></button>
+          <div class="faq-a"><p>IP disputes are decided on the technical record — claim elements, prior art, device behaviour, data flows. A counsel who built telecom networks reads that record natively, finds the decisive detail, and explains it to the court in terms that win.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What is the realistic timeline for a patent dispute in China?<span class="plus">+</span></button>
+          <div class="faq-a"><p>It depends on forum and complexity — from several months for administrative enforcement to two to three years for a full patent infringement suit with parallel invalidation. The strategy memo sets expectations honestly from day one.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <h2 class="reveal">A foreign right in China deserves a Chinese counsel who reads your technology.</h2>
+    <p class="reveal reveal-delay-1">Start with a confidential call — in English, at no cost, with no obligation.</p>
+    <a href="#/contact" class="btn btn-primary reveal reveal-delay-2" data-route="contact">Book the Call</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     CASES
+============================================================ -->
+<section class="page-content" id="cases">
+  <div class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Representative Cases</p>
+      <h1>Six matters, one discipline</h1>
+      <p>Anonymised summaries of recent engagements, presented as the issues were approached: understand the technology, attack the evidence, defend the client.</p>
+    </div>
+  </div>
+
+  <div class="section section-white">
+    <div class="container">
+      <div class="case-grid" style="grid-template-columns:1fr 1fr;">
+        <div class="case-card reveal">
+          <span class="case-tag">Patent · Infringement Defence</span>
+          <h3>Hubei Electrical Appliance Manufacturer — Multi-Million RMB Defence</h3>
+          <p><strong style="font-weight:600;">Issue:</strong> The plaintiff alleged that the client's manufacturing equipment infringed a patent that had already prevailed in an earlier case. Prior strategy had failed; exposure was in the millions of RMB.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Approach:</strong> A forensic re-reading of the control chip's algorithm logic — a detail both sides and the court had overlooked — rebuilt the technical record, enabling combined legitimate-source and non-infringement defences.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Result:</strong> Loss exposure eliminated for the client.</p>
+        </div>
+        <div class="case-card reveal reveal-delay-1">
+          <span class="case-tag">Patent · Invalidation</span>
+          <h3>Zhangjiagang Elevator Decoration Co. — Core Patent Revived</h3>
+          <p><strong style="font-weight:600;">Issue:</strong> CNIPA had declared the client's core elevator patent wholly invalid. The patented solution looked deceptively simple — two edges meeting at an angle — making the adverse ruling hard to attack.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Approach:</strong> Mechanical analysis of the elevator system and the patented component, then a detailed rebuttal of why each piece of evidence relied upon in the invalidation decision did not support the finding.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Result:</strong> The invalidation was reversed. The client's core commercial interest was restored.</p>
+        </div>
+        <div class="case-card reveal">
+          <span class="case-tag">Patent · Infringement Defence</span>
+          <h3>Liaoning Petrochemical Machinery &amp; Instrumentation Co.</h3>
+          <p><strong style="font-weight:600;">Issue:</strong> The client, a defendant in a patent infringement suit, faced claims over industrial instrumentation.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Approach:</strong> Close analysis of the plaintiff's evidence exposed fundamental defects in its proof. A prior-art and non-infringement defence was assembled and put before the court.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Result:</strong> The plaintiff withdrew the suit.</p>
+        </div>
+        <div class="case-card reveal reveal-delay-1">
+          <span class="case-tag">Patent · Utility Model</span>
+          <h3>Guizhou Mechanical Technology Co. — Invalidating the Asserted Patent</h3>
+          <p><strong style="font-weight:600;">Issue:</strong> A utility model patent was asserted against the client's product line, threatening its core offering.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Approach:</strong> Detailed feature-by-feature comparison for the non-infringement defence, paired with a parallel invalidation petition against the asserted patent.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Result:</strong> The plaintiff lost the rights basis for its claim.</p>
+        </div>
+        <div class="case-card reveal">
+          <span class="case-tag">Trademark · Administrative</span>
+          <h3>Jiangsu Biotech Co. — Registration Refusal Reversed</h3>
+          <p><strong style="font-weight:600;">Issue:</strong> The client's trademark application had been refused registration by CNIPA.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Approach:</strong> A structured distinctiveness argument with supporting evidence, presented before the Trademark Review and Adjudication Board.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Result:</strong> Registration was obtained.</p>
+        </div>
+        <div class="case-card reveal reveal-delay-1">
+          <span class="case-tag">Trade Secret · Advisory</span>
+          <h3>Beijing Research Institute — Trade Secret Management Programme</h3>
+          <p><strong style="font-weight:600;">Issue:</strong> A research institute needed a defensible trade secret governance framework to protect its core know-how.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Approach:</strong> Audited existing processes; designed classification, access-control, confidentiality and incident-response protocols; integrated the framework with HR and IT workflows.</p>
+          <p style="margin-top:10px;"><strong style="font-weight:600;">Result:</strong> The framework was adopted institution-wide.</p>
+        </div>
+      </div>
+      <p class="reveal" style="margin-top:40px; font-size:13px; color:var(--slate); text-align:center;">Case details are anonymised to protect client confidentiality. Full references are available on request and under appropriate privilege.</p>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <h2 class="reveal">Your matter may be the next case study.</h2>
+    <p class="reveal reveal-delay-1">Confidential by default. Let's talk about what is happening in your market.</p>
+    <a href="#/contact" class="btn btn-primary reveal reveal-delay-2" data-route="contact">Start the Conversation</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICE PROCESS
+============================================================ -->
+<section class="page-content" id="process">
+  <div class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Service Process</p>
+      <h1>Five steps from first email to enforcement</h1>
+      <p>Overseas clients hesitate at the first step — not knowing what they can safely share, with whom, or what it will cost. This page removes that friction.</p>
+    </div>
+  </div>
+
+  <div class="section section-white">
+    <div class="container">
+      <div class="process-grid">
+        <div class="step-card reveal">
+          <div class="step-num">01</div>
+          <h3>Confidential Intake</h3>
+          <p>A 30-minute call, in English, under privilege. We listen first; we do not ask you to sign anything before we understand the problem.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-1">
+          <div class="step-num">02</div>
+          <h3>Strategy Memo</h3>
+          <p>A written, English-language memorandum: the legal landscape, realistic outcomes, forum options, timeline and fee envelope.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-2">
+          <div class="step-num">03</div>
+          <h3>Engagement &amp; Scope</h3>
+          <p>A clear engagement letter with defined deliverables, fixed milestones and a transparent fee arrangement. No surprise invoices.</p>
+        </div>
+        <div class="step-card reveal reveal-delay-3">
+          <div class="step-num">04</div>
+          <h3>Execution</h3>
+          <p>Filings, evidence preservation, hearings, negotiations — managed in Chinese, reported to you in English on a defined cadence.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">05</div>
+          <h3>Closure &amp; Review</h3>
+          <p>A post-matter review. Follow-on enforcement or annual IP audits continue only if you wish.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-warm">
+    <div class="container">
+      <p class="section-eyebrow center reveal">What To Expect</p>
+      <h2 class="section-title center reveal">Working with us, week by week</h2>
+      <div class="two-col-block" style="display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:44px;">
+        <div class="cb-card reveal" style="background:var(--white); border:1px solid var(--line); padding:36px 30px;">
+          <h3>In the first week</h3>
+          <ul>
+            <li>Confidential call within 3 business days of your enquiry</li>
+            <li>Initial assessment of the position, in plain English</li>
+            <li>Clear guidance on what to share in writing, and how</li>
+            <li>Honest view on whether the matter is worth pursuing</li>
+          </ul>
+        </div>
+        <div class="cb-card reveal reveal-delay-1" style="background:var(--white); border:1px solid var(--line); padding:36px 30px;">
+          <h3>Throughout the engagement</h3>
+          <ul>
+            <li>Written strategy memo before any commitment</li>
+            <li>Status updates in English on the agreed cadence</li>
+            <li>Direct, fast answers — you never wait a week for a yes or no</li>
+            <li>Itemised fees: no surprise invoices, no hidden disbursements</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <h2 class="reveal">The first step costs 30 minutes.</h2>
+    <p class="reveal reveal-delay-1">No documents required. No obligation. Just a clear read on your position.</p>
+    <a href="#/contact" class="btn btn-primary reveal reveal-delay-2" data-route="contact">Book Step One</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     INSIGHTS
+============================================================ -->
+<section class="page-content" id="insights">
+  <div class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Insights</p>
+      <h1>Scholarship meets courtroom practice</h1>
+      <p>Selected publications and lectures on intellectual property law — the research behind the practice.</p>
+    </div>
+  </div>
+
+  <div class="section section-white">
+    <div class="container">
+      <div class="insights-grid">
+        <div class="reveal">
+          <p class="section-eyebrow">Publications</p>
+          <h2 class="section-title" style="font-size:26px;">Selected Articles</h2>
+          <ul class="insight-list">
+            <li>
+              <div class="insight-type">Trade Secret Law</div>
+              <h3>The Head-Knowledge Defence in Trade Secret Protection</h3>
+              <p>An examination of the head-knowledge defence — the line between an employee's residual skill and an employer's protectable trade secret — grounded in comparative analysis of US and Chinese practice. Also the subject of the author's master's thesis.</p>
+            </li>
+            <li>
+              <div class="insight-type">Patent Law · Comparative</div>
+              <h3>Determination of Inventiveness in US Patent Law</h3>
+              <p>An analysis of the non-obviousness standard under US patent law and the lessons its structured inquiry offers for Chinese practice.</p>
+            </li>
+            <li>
+              <div class="insight-type">Trade Secret Law</div>
+              <h3>Whether Trade Secrets Are "Readily Obtainable"</h3>
+              <p>On the "readily obtainable" standard in trade secret misappropriation analysis — where the line falls, and why it matters for defendants and plaintiffs alike.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="section-eyebrow">Lectures</p>
+          <h2 class="section-title" style="font-size:26px;">Teaching &amp; Speaking</h2>
+          <ul class="insight-list">
+            <li>
+              <div class="insight-type">Lecture</div>
+              <h3>The History and Current Status of Trade Secret Protection</h3>
+              <p>From the first codifications to the current statutory regime — how trade secret law evolved in China and where it stands today.</p>
+            </li>
+            <li>
+              <div class="insight-type">Lecture</div>
+              <h3>Evolution of Standards for Trade Secret Infringement Determination</h3>
+              <p>How Chinese courts and tribunals have refined the test for misappropriation, and what the shifting standards mean for litigants.</p>
+            </li>
+            <li>
+              <div class="insight-type">Industry Training</div>
+              <h3>Technical Training, Huawei Shanghai R&amp;D Centre &amp; Russia Programmes</h3>
+              <p>Before the bar: lectured on 3GPP protocols and Huawei core-network solutions at the Shanghai R&amp;D Centre and for Huawei's Russian training programmes.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-warm">
+    <div class="container-narrow">
+      <div class="quote reveal" style="margin:0;">
+        "The published record is the practice made visible. These pieces document the questions that drive the client work — and the answers that come back from the courtroom."
+        <span class="quote-cite">— On the relationship between scholarship and practice</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <h2 class="reveal">Bring a question your own lawyers cannot answer.</h2>
+    <p class="reveal reveal-delay-1">The research is public. The counsel is private.</p>
+    <a href="#/contact" class="btn btn-primary reveal reveal-delay-2" data-route="contact">Ask the Question</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+============================================================ -->
+<section class="page-content" id="contact">
+  <div class="page-hero">
+    <div class="container">
+      <p class="hero-eyebrow">Contact</p>
+      <h1>Start with a confidential conversation</h1>
+      <p>Tell us what is happening in your market. Within three business days, we will give you an honest read on your position — in English, under privilege.</p>
+    </div>
+  </div>
+
+  <div class="section section-white">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="form-success" id="formSuccess">
+            <strong>Thank you — your message has been received.</strong><br />
+            We will respond within three business days. For urgent matters, please use the phone or email below.
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="f-name">Full Name <span class="req">*</span></label>
+              <input type="text" id="f-name" name="name" placeholder="e.g. James Anderson" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="f-email">Work Email <span class="req">*</span></label>
+              <input type="email" id="f-email" name="email" placeholder="you@company.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="f-company">Company</label>
+              <input type="text" id="f-company" name="company" placeholder="Company name (optional)" />
+            </div>
+            <div class="form-group">
+              <label for="f-subject">Nature of the Matter <span class="req">*</span></label>
+              <select id="f-subject" name="subject" required>
+                <option value="" selected disabled>Select one…</option>
+                <option>Patent dispute / infringement</option>
+                <option>Patent invalidation</option>
+                <option>Trade secret protection or dispute</option>
+                <option>Trademark dispute / anti-squatting</option>
+                <option>Copyright matter</option>
+                <option>Market-entry IP strategy</option>
+                <option>Other / not sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f-message">Brief Description <span class="req">*</span></label>
+              <textarea id="f-message" name="message" placeholder="In a few sentences: the technology, the situation, what you are worried about." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Enquiry</button>
+            <p class="form-note">Your information is treated as confidential and is never shared. This form does not create an attorney–client relationship; that begins with a written engagement.</p>
+          </form>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <div class="contact-info">
+            <h3>Direct Contact</h3>
+            <div class="info-row">
+              <div class="info-label">Phone / WhatsApp / WeChat</div>
+              <div class="info-value"><a href="tel:+8618810861822">+86 188 1086 1822</a></div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">EMAIL</div>
+              <div class="info-value">zhaofeng.wang@hengdulaw.com <span style="font-size:12px; color:var(--slate);"></span></div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">Office</div>
+              <div class="info-value">Beijing Hengdu Law Firm<br />50th Floor, Tower B, China World Trade Center, No. 1 Jianguomenwai Avenue, Chaoyang District, Beijing, People's Republic of China</div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">Working Languages</div>
+              <div class="info-value">English · 中文 (Mandarin)</div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">Consultation Hours</div>
+              <div class="info-value">Monday – Friday, 09:00 – 18:00 (GMT+8)<br />Video calls by arrangement across time zones</div>
+            </div>
+            <div class="contact-note">
+              <strong style="color:var(--ink);">Prefer to be reached by email?</strong><br />
+              Complete the form and we will respond within three business days. For urgent enforcement windows, call or message via WeChat — the fastest route.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="brand" style="margin-bottom:20px;">
+        <span class="brand-mark" style="border-color:var(--gold); color:#fff;">ZW</span>
+        <span>
+          <span class="brand-name" style="display:block; color:#fff;">Zhaofeng Wang</span>
+          <span class="brand-sub" style="color:rgba(255,255,255,0.5);">Cross-Border IP Counsel</span>
+        </span>
+      </div>
+      <p>Advising overseas technology and manufacturing companies on intellectual property in China — with ten years of engineering practice behind every brief.</p>
+    </div>
+    <div>
+      <h4>Practice</h4>
+      <ul>
+        <li><a href="#/practice" data-route="practice">Patent Litigation</a></li>
+        <li><a href="#/practice" data-route="practice">Trade Secrets</a></li>
+        <li><a href="#/practice" data-route="practice">Trademark</a></li>
+        <li><a href="#/practice" data-route="practice">Copyright</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#/about" data-route="about">About</a></li>
+        <li><a href="#/cross-border" data-route="cross-border">Cross-Border IP</a></li>
+        <li><a href="#/cases" data-route="cases">Cases</a></li>
+        <li><a href="#/process" data-route="process">Service Process</a></li>
+        <li><a href="#/insights" data-route="insights">Insights</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p style="margin-bottom:10px;">Beijing Hengdu Law Firm<br />50th Floor, Tower B, China World Trade Center, Chaoyang District, Beijing, China</p>
+      <p style="margin-bottom:10px;"><a href="tel:+8618810861822" style="color:var(--gold);">+86 188 1086 1822</a></p>
+      <p style="margin-bottom:10px;">Email: zhaofeng.wang@hengdulaw.com</p>
+      <p style="margin-bottom:0;">English · 中文</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Zhaofeng Wang. All rights reserved.</span>
+    <span>Attorney Advertising Disclaimer · Member of the China IP Research Society</span>
+  </div>
+  <div class="footer-disclaimer" style="max-width:1200px; margin:0 auto; padding:0 32px 28px;">
+    This website is provided for general information only and does not constitute legal advice. It is not intended to create, and receipt of it does not constitute, an attorney–client relationship. Every matter is different; results depend on the specific facts and law applicable at the time. No content on this site should be relied upon without the advice of qualified counsel familiar with your circumstances.
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- ROUTER ---------- */
+  var validRoutes = ["home", "about", "practice", "cross-border", "cases", "process", "insights", "contact"];
+
+  function currentRoute() {
+    var hash = window.location.hash;
+    if (hash.indexOf("#/") === 0) {
+      var r = hash.slice(2);
+      if (validRoutes.indexOf(r) > -1) return r;
+    }
+    return "home";
+  }
+
+  function navigate(route) {
+    var pages = document.querySelectorAll(".page-content");
+    pages.forEach(function (p) { p.classList.remove("active"); });
+
+    var target = document.getElementById(route) || document.getElementById("home");
+    target.classList.add("active");
+
+    // Update nav active states
+    var links = document.querySelectorAll(".nav-link, .brand");
+    links.forEach(function (l) {
+      if (l.getAttribute("data-route") === route) l.classList.add("active");
+      else l.classList.remove("active");
+    });
+
+    // Re-trigger reveal animations in the visible page
+    var reveals = target.querySelectorAll(".reveal");
+    reveals.forEach(function (el) { el.classList.remove("revealed"); });
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        reveals.forEach(function (el, i) {
+          setTimeout(function () {
+            var rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight - 40) {
+              el.classList.add("revealed");
+            } else {
+              el.classList.add("revealed"); // always reveal on page nav for simplicity
+            }
+          }, i < 6 ? i * 60 : 0);
+        });
+      });
+    });
+
+    window.scrollTo({ top: 0, behavior: "instant" });
+    closeMobileMenu();
+
+    // Close FAQ items
+    var faqItems = document.querySelectorAll(".faq-item.open");
+    faqItems.forEach(function (f) {
+      f.classList.remove("open");
+      var a = f.querySelector(".faq-a");
+      if (a) a.style.maxHeight = null;
+    });
+
+    // Update document title
+    var titles = {
+      home: "Zhaofeng Wang | Cross-Border IP Counsel — Beijing",
+      about: "About | Zhaofeng Wang — Cross-Border IP Counsel",
+      practice: "Practice Areas | Zhaofeng Wang",
+      "cross-border": "Cross-Border IP | Zhaofeng Wang",
+      cases: "Representative Cases | Zhaofeng Wang",
+      process: "Service Process | Zhaofeng Wang",
+      insights: "Insights | Zhaofeng Wang",
+      contact: "Contact | Zhaofeng Wang"
+    };
+    document.title = titles[route] || titles.home;
+  }
+
+  /* ---------- MOBILE MENU ---------- */
+  var menuToggle = document.getElementById("menuToggle");
+  var mobileMenu = document.getElementById("mobileMenu");
+
+  function openMobileMenu() {
+    mobileMenu.classList.add("open");
+    menuToggle.classList.add("open");
+    menuToggle.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+  }
+  function closeMobileMenu() {
+    mobileMenu.classList.remove("open");
+    menuToggle.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+  }
+  if (menuToggle) {
+    menuToggle.addEventListener("click", function () {
+      if (mobileMenu.classList.contains("open")) closeMobileMenu();
+      else openMobileMenu();
+    });
+  }
+
+  /* ---------- HEADER SCROLL ---------- */
+  var header = document.getElementById("siteHeader");
+  var backTop = document.getElementById("backTop");
+  function onScroll() {
+    if (window.scrollY > 10) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+    if (window.scrollY > 600) backTop.classList.add("visible");
+    else backTop.classList.remove("visible");
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  backTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- INITIAL NAV ---------- */
+  window.addEventListener("hashchange", function () {
+    navigate(currentRoute());
+  });
+  navigate(currentRoute());
+
+  /* ---------- SCROLL REVEAL ---------- */
+  var revealObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("revealed");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+
+  document.querySelectorAll(".reveal").forEach(function (el) { revealObserver.observe(el); });
+
+  /* ---------- FAQ ---------- */
+  var faqItems = document.querySelectorAll(".faq-item");
+  faqItems.forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function () {
+      var isOpen = item.classList.contains("open");
+      // Close all
+      faqItems.forEach(function (f) {
+        f.classList.remove("open");
+        var a = f.querySelector(".faq-a");
+        if (a) a.style.maxHeight = null;
+      });
+      // Open clicked if it wasn't open
+      if (!isOpen) {
+        item.classList.add("open");
+        var ans = item.querySelector(".faq-a");
+        ans.style.maxHeight = ans.scrollHeight + "px";
+      }
+    });
+  });
+
+  /* ---------- FORM ---------- */
+  var form = document.getElementById("contactForm");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("f-name");
+      var email = document.getElementById("f-email");
+      var subject = document.getElementById("f-subject");
+      var message = document.getElementById("f-message");
+      var firstInvalid = null;
+
+      function setError(input, show) {
+        if (show) {
+          input.style.borderColor = "#B3574A";
+          input.style.background = "#FDF6F5";
+        } else {
+          input.style.borderColor = "";
+          input.style.background = "";
+        }
+      }
+
+      var ok = true;
+      if (!name.value.trim()) { setError(name, true); firstInvalid = firstInvalid || name; ok = false; }
+      else setError(name, false);
+      if (!email.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) { setError(email, true); firstInvalid = firstInvalid || email; ok = false; }
+      else setError(email, false);
+      if (!subject.value) { setError(subject, true); firstInvalid = firstInvalid || subject; ok = false; }
+      else setError(subject, false);
+      if (!message.value.trim() || message.value.trim().length < 10) { setError(message, true); firstInvalid = firstInvalid || message; ok = false; }
+      else setError(message, false);
+
+      if (!ok) {
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+
+      // Build mailto fallback + show success
+      var bodyText = "Name: " + name.value.trim() + "\nEmail: " + email.value.trim() +
+        "\nCompany: " + (document.getElementById("f-company").value.trim() || "—") +
+        "\nMatter: " + subject.value + "\n\n" + message.value.trim();
+      var mailto = "mailto:zhaofeng.wang@hengdulaw.com?subject=" +
+        encodeURIComponent("Website enquiry — " + subject.value) +
+        "&body=" + encodeURIComponent(bodyText);
+
+      var success = document.getElementById("formSuccess");
+      success.classList.add("show");
+      form.reset();
+      success.scrollIntoView({ behavior: "smooth", block: "center" });
+
+      // Note: replace the placeholder address with the real address before launch.
+      // For demo purposes, the mailto link is provided as a fallback.
+      setTimeout(function () {
+        window.location.href = mailto;
+      }, 1200);
+    });
+
+    // Clear errors on input
+    ["f-name", "f-email", "f-subject", "f-message"].forEach(function (id) {
+      var el = document.getElementById(id);
+      el.addEventListener("input", function () {
+        el.style.borderColor = "";
+        el.style.background = "";
+      });
+    });
+  }
+
+  /* ---------- FOOTER YEAR ---------- */
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* ---------- PRELOAD IMAGES ---------- */
+  window.addEventListener("load", function () {
+    var img = document.querySelector(".profile-photo-frame img");
+    if (img) img.addEventListener("error", function () {
+      this.closest(".profile-photo-frame").innerHTML =
+        '<div style="height:420px; display:flex; align-items:center; justify-content:center; background:var(--paper-warm); color:var(--slate); font-family:var(--serif); font-size:18px;">Zhaofeng Wang · Beijing</div>';
+    });
+  });
+})();
+</script>
+</body>
+</html>
